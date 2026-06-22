@@ -1,0 +1,6 @@
+## Prerequisites
+To run this notebook, you need the following Python libraries installed:
+numpy
+pandas
+matplotlib
+scikit-learn
