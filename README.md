@@ -1,11 +1,11 @@
 # 📊 Machine Learning Learning Repo
 
-## 🔥 Project: Simple Linear Regression
+## 🔥 Project: All Projects About Regressions 
 
-This project demonstrates a basic Machine Learning model using Python.
+These projects demonstrates about Machine Learning models using Python.
 
 ## 📌 Problem
-Predict salary based on years of experience.
+I try my best to solve the problems by using regressions model in easy way.
 
 ## ⚙️ Tools Used
 - Python
@@ -13,15 +13,12 @@ Predict salary based on years of experience.
 - Matplotlib
 - Scikit-Learn
 
-## 📈 Output
-- Linear regression graph
-- Model accuracy (R² score)
 
 ## 📊 Result
-The model learns a linear relationship between experience and salary.
+The model learns from data and make better predictions.
 
 ## 🚀 How to Run
 
 ```bash
 pip install -r requirements.txt
-python src/model.py
+python src/model.py , of every models 
