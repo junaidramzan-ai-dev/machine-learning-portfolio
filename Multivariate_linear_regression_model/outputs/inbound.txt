@@ -1,0 +1,39 @@
+what is inbound and outbound traffic in azure
+
+Azure file shares
+
+resource tags
+
+compliance, audit, azure policy, Conditional Access
+
+
+Azure Advisor
+
+
+Azure Monitor
+
+
+Azure Service Health
+
+
+Log Analytics
+
+
+
+ZjLjTmM6FvvyRnrb2rfNWOZOTa6ip5If
+
+263JGJPfgU6LtdEvgfWU1XP5yac29mFx
+
+MNk8KNH3Usiio41PRUEoDFPqfxLPlSmx
+
+2WmrDFRmJIq3IPxneAaMGhap0pFhF3NJ
+
+4oQYVPkxZOOEOO5pTW81FB8j8lxXGUQw   -> 5
+
+HWasnPhtq9AVKe0dmk45nxy20cvUa6EG
+
+morbNTDkSW6jIlUc0ymOdMaLnOlFVAaj   -> 7
+
+
+
+
