@@ -1,1 +1,0 @@
-Metrics tells us about the accuracy of predictions that is observed

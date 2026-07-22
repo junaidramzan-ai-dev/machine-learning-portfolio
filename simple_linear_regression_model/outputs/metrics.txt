@@ -1,1 +1,0 @@
-The model achieved an R² score of approximately 0.957, indicating a strong linear relationship between years of experience and salary.
